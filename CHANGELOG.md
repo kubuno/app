@@ -9,6 +9,8 @@ number at release time, and CI publishes that section as the GitHub Release note
 
 ## [Unreleased]
 
+## [0.1.11] - 2026-12-10
+
 ### Added
 - **Demo mode** flag (`KUBUNO_DEMO_MODE=1`, set by the core on a public demo) is read at startup. The server makes no outbound call other than to the core, so nothing is refused.
 
@@ -207,7 +209,8 @@ number at release time, and CI publishes that section as the GitHub Release note
 
 ## [0.1.6] - 2026-08-19
 
-[Unreleased]: https://github.com/kubuno/app/compare/v0.1.10...HEAD
+[Unreleased]: https://github.com/kubuno/app/compare/v0.1.11...HEAD
+[0.1.11]: https://github.com/kubuno/app/releases/tag/v0.1.11
 [0.1.10]: https://github.com/kubuno/app/releases/tag/v0.1.10
 [0.1.9]: https://github.com/kubuno/app/releases/tag/v0.1.9
 [0.1.8]: https://github.com/kubuno/app/releases/tag/v0.1.8
