@@ -9,6 +9,9 @@ number at release time, and CI publishes that section as the GitHub Release note
 
 ## [Unreleased]
 
+### Added
+- **Demo mode** flag (`KUBUNO_DEMO_MODE=1`, set by the core on a public demo) is read at startup. The server makes no outbound call other than to the core, so nothing is refused.
+
 ## [0.1.10] - 2026-12-10
 
 ### Changed
